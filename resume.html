@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ratchata Pramuan — Resume</title>
+  <style>
+    :root {
+      --accent: #0b74de;
+      --bg: #ffffff;
+      --muted: #6b7280;
+      --text: #0f1724;
+      --card-bg: #f8fafc;
+      --max-width: 900px;
+      --gap: 18px;
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f6fc; color: var(--text); }
+
+    header {
+      background: var(--accent);
+      color: white;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 4px;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background: white;
+    }
+
+    @media (max-width: 768px) {
+      nav ul { display: none; flex-direction: column; background: var(--accent); padding: 10px; }
+      nav ul.active { display: flex; }
+      .menu-toggle { display: flex; }
+    }
+
+    .container { max-width: var(--max-width); margin: 30px auto; padding: 20px; background: var(--card-bg); border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--accent);
+    }
+
+    h1 { font-size: 28px; margin: 15px 0 5px; }
+    em { display: block; font-style: italic; color: var(--muted); }
+
+    .divider { border-top: 2px solid var(--accent); margin: 30px 0; }
+
+    section { margin-bottom: 30px; }
+    section h2 { color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+
+    ol { margin-top: 10px; }
+    footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Ratchata Pramuan</div>
+    <div class="menu-toggle" id="menuToggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <nav>
+      <ul id="menu">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#employment">Employment History</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="profile">
+      <img src="wwwd.jpg" alt="Profile Photo">
+      <h1>Ratchata Pramuan</h1>
+      <em>Digital and Information Technology</em>
+      <p>Faculty of Engineering and Technology</p>
+      <p><a href="http://pim.ac.th" target="_blank">Panyapiwat Institute of Management (PIM)</a></p>
+    </div>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>An aspiring programmer passionate about technology and innovation. Skilled in IoT and software development with a focus on creating efficient and user-friendly solutions.</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Panyapiwat Institute of Management (PIM)</strong></p>
+      <p>Faculty of Engineering and Technology — Major: Digital and Information Technology</p>
+      <p>GPAX: 3.40</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="employment">
+      <h2>Employment History</h2>
+      <p><strong>CP ALL Public Company Limited</strong> — Mar – May 2025</p>
+      <ul>
+        <li>Operated cashier system and provided professional customer service.</li>
+        <li>Responded to customer inquiries accurately and appropriately.</li>
+        <li>Restocked beverages and food products neatly organized by expiration date.</li>
+      </ul>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>IoT Development</li>
+        <li>Google Sheets Integration</li>
+      </ul>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ol>
+        <li>Email: pramuanratchata</li>
+        <li>Phone: 09x-xxx-xxxx</li>
+        <li>Address: Nonthaburi, Thailand</li>
+      </ol>
+    </section>
+
+    <footer>
+      © 2025 Ratchata Pramuan — All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const menu = document.getElementById('menu');
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
